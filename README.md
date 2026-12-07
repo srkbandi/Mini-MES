@@ -67,8 +67,8 @@ The data model is described in [docs/data_model.md](docs/data_model.md).
 ## Run it
 
 ```bash
-git clone https://github.com/<your-username>/mini-mes.git
-cd mini-mes
+git clone https://github.com/srkbandi/Mini-MES.git
+cd Mini-MES
 pip install -r requirements.txt
 python scripts/seed_demo.py     # simulates 36 hours of production
 streamlit run app.py
@@ -106,7 +106,7 @@ tests/            pytest suite
 
 ## What I'd add next
 
-- An OPC UA or MQTT listener so machines report their own states (see my [OEE dashboard project](https://github.com/<your-username>/oee-dashboard))
+- An OPC UA or MQTT listener so machines report their own states (see my [OEE dashboard project](https://github.com/srkbandi/oee-dashboard))
 - Recipe management and SPC charts at wire bond
 - Electronic signatures on hold release
 - PostgreSQL and a REST API for an ERP connector
